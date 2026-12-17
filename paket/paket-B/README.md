@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-B.jpg" alt="Paket B — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-B.jpg" alt="Paket B — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET B — Cloudflare Static</h1>

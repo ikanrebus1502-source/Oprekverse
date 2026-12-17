@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-K.jpg" alt="Paket K — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-K.jpg" alt="Paket K — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET K — Oprekverse Hybrid 🎯</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-I.jpg" alt="Paket I — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-I.jpg" alt="Paket I — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET I — Multi-Service Docker</h1>

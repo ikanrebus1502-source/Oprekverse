@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/paket/banner-katalog.jpg" alt="Katalog Paket Arsitektur — Oprekverse" width="100%">
+  <img src="../assets/paket/banner-oprekverse-katalog.jpg" alt="Katalog Paket Arsitektur — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">📦 Katalog Paket Arsitektur</h1>
