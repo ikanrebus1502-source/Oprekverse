@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-oprekverse-D.jpg" alt="Paket D — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-v2-D.jpg" alt="Paket D — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET D — Vercel + Supabase</h1>

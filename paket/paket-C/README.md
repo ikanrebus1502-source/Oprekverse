@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-oprekverse-C.jpg" alt="Paket C — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-v2-C.jpg" alt="Paket C — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET C — cPanel Shared</h1>

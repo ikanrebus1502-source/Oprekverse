@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-oprekverse-G.jpg" alt="Paket G — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-v2-G.jpg" alt="Paket G — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET G — Railway Fullstack</h1>

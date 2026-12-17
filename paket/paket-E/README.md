@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-oprekverse-E.jpg" alt="Paket E — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-v2-E.jpg" alt="Paket E — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET E — VPS Coolify</h1>

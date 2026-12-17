@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-oprekverse-J.jpg" alt="Paket J — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-v2-J.jpg" alt="Paket J — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET J — Self-hosted AI Stack</h1>

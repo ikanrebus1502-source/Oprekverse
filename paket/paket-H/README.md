@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../assets/paket/banner-oprekverse-H.jpg" alt="Paket H — Oprekverse" width="100%">
+  <img src="../../assets/paket/banner-oprekverse-v2-H.jpg" alt="Paket H — Oprekverse" width="100%">
 </p>
 
 <h1 align="center">PAKET H — Monorepo Turborepo</h1>
